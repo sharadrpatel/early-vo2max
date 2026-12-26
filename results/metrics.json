@@ -1,0 +1,1356 @@
+{
+  "tests": 863,
+  "athletes": 756,
+  "dropped": {
+    "missing gas exchange": 11,
+    "missing heart rate": 1,
+    "submaximal effort": 117
+  },
+  "vo2max_mean_sd": [
+    46.7,
+    8.8
+  ],
+  "peak_speed_mean_sd": [
+    16.3,
+    2.5
+  ],
+  "repeat_tests": {
+    "pairs_within_one_year": 83,
+    "typical_error_pct": {
+      "vo2max": 8.0,
+      "peak_speed": 3.0,
+      "easy": 6.6
+    },
+    "rank_corr_vo2max_vs_easy_vo2": 0.7,
+    "rank_corr_vo2max_vs_peak_speed": 0.2
+  },
+  "all_usable": {
+    "peak_speed": {
+      "0.70": {
+        "tests": 572,
+        "athletes": 505,
+        "median_pct_of_test_time": 46.2,
+        "median_pct_of_vo2max_reached": 59.1,
+        "models": {
+          "demographics": {
+            "mae": 1.38,
+            "mae_ci": [
+              1.27,
+              1.48
+            ],
+            "rmse": 1.83,
+            "bias": 0.06,
+            "r2": 0.152,
+            "coverage_90": 0.906,
+            "half_width": 2.8
+          },
+          "full": {
+            "mae": 1.14,
+            "mae_ci": [
+              1.06,
+              1.23
+            ],
+            "rmse": 1.5,
+            "bias": 0.03,
+            "r2": 0.431,
+            "coverage_90": 0.903,
+            "half_width": 2.45
+          },
+          "kinetic": {
+            "mae": 1.39,
+            "mae_ci": [
+              1.29,
+              1.49
+            ],
+            "rmse": 1.79,
+            "bias": -0.01,
+            "r2": 0.193
+          },
+          "watch": {
+            "mae": 1.19,
+            "mae_ci": [
+              1.1,
+              1.28
+            ],
+            "rmse": 1.57,
+            "bias": 0.03,
+            "r2": 0.373,
+            "coverage_90": 0.908,
+            "half_width": 2.5
+          }
+        }
+      },
+      "0.75": {
+        "tests": 704,
+        "athletes": 613,
+        "median_pct_of_test_time": 52.0,
+        "median_pct_of_vo2max_reached": 65.6,
+        "models": {
+          "demographics": {
+            "mae": 1.47,
+            "mae_ci": [
+              1.37,
+              1.58
+            ],
+            "rmse": 1.96,
+            "bias": 0.08,
+            "r2": 0.194,
+            "coverage_90": 0.896,
+            "half_width": 2.97
+          },
+          "full": {
+            "mae": 1.15,
+            "mae_ci": [
+              1.07,
+              1.23
+            ],
+            "rmse": 1.49,
+            "bias": 0.01,
+            "r2": 0.532,
+            "coverage_90": 0.906,
+            "half_width": 2.57
+          },
+          "kinetic": {
+            "mae": 1.45,
+            "mae_ci": [
+              1.36,
+              1.55
+            ],
+            "rmse": 1.86,
+            "bias": -0.0,
+            "r2": 0.273
+          },
+          "watch": {
+            "mae": 1.21,
+            "mae_ci": [
+              1.13,
+              1.3
+            ],
+            "rmse": 1.59,
+            "bias": 0.02,
+            "r2": 0.47,
+            "coverage_90": 0.9,
+            "half_width": 2.66
+          }
+        }
+      },
+      "0.80": {
+        "tests": 793,
+        "athletes": 691,
+        "median_pct_of_test_time": 58.5,
+        "median_pct_of_vo2max_reached": 71.3,
+        "models": {
+          "demographics": {
+            "mae": 1.52,
+            "mae_ci": [
+              1.42,
+              1.63
+            ],
+            "rmse": 2.04,
+            "bias": 0.14,
+            "r2": 0.233,
+            "coverage_90": 0.9,
+            "half_width": 3.2
+          },
+          "full": {
+            "mae": 1.12,
+            "mae_ci": [
+              1.05,
+              1.19
+            ],
+            "rmse": 1.44,
+            "bias": -0.01,
+            "r2": 0.617,
+            "coverage_90": 0.903,
+            "half_width": 2.39
+          },
+          "kinetic": {
+            "mae": 1.46,
+            "mae_ci": [
+              1.37,
+              1.55
+            ],
+            "rmse": 1.86,
+            "bias": -0.0,
+            "r2": 0.362
+          },
+          "watch": {
+            "mae": 1.23,
+            "mae_ci": [
+              1.15,
+              1.3
+            ],
+            "rmse": 1.57,
+            "bias": 0.01,
+            "r2": 0.547,
+            "coverage_90": 0.902,
+            "half_width": 2.62
+          }
+        }
+      },
+      "0.85": {
+        "tests": 830,
+        "athletes": 725,
+        "median_pct_of_test_time": 65.9,
+        "median_pct_of_vo2max_reached": 77.7,
+        "models": {
+          "demographics": {
+            "mae": 1.57,
+            "mae_ci": [
+              1.46,
+              1.68
+            ],
+            "rmse": 2.09,
+            "bias": 0.14,
+            "r2": 0.237,
+            "coverage_90": 0.901,
+            "half_width": 3.29
+          },
+          "full": {
+            "mae": 1.04,
+            "mae_ci": [
+              0.97,
+              1.1
+            ],
+            "rmse": 1.34,
+            "bias": -0.0,
+            "r2": 0.689,
+            "coverage_90": 0.904,
+            "half_width": 2.19
+          },
+          "kinetic": {
+            "mae": 1.44,
+            "mae_ci": [
+              1.36,
+              1.53
+            ],
+            "rmse": 1.83,
+            "bias": -0.0,
+            "r2": 0.417
+          },
+          "watch": {
+            "mae": 1.16,
+            "mae_ci": [
+              1.09,
+              1.23
+            ],
+            "rmse": 1.49,
+            "bias": -0.01,
+            "r2": 0.615,
+            "coverage_90": 0.899,
+            "half_width": 2.47
+          }
+        }
+      },
+      "0.90": {
+        "tests": 824,
+        "athletes": 722,
+        "median_pct_of_test_time": 74.8,
+        "median_pct_of_vo2max_reached": 84.7,
+        "models": {
+          "demographics": {
+            "mae": 1.58,
+            "mae_ci": [
+              1.47,
+              1.69
+            ],
+            "rmse": 2.09,
+            "bias": 0.14,
+            "r2": 0.267,
+            "coverage_90": 0.902,
+            "half_width": 3.32
+          },
+          "full": {
+            "mae": 0.91,
+            "mae_ci": [
+              0.86,
+              0.97
+            ],
+            "rmse": 1.16,
+            "bias": -0.01,
+            "r2": 0.773,
+            "coverage_90": 0.903,
+            "half_width": 1.93
+          },
+          "kinetic": {
+            "mae": 1.36,
+            "mae_ci": [
+              1.29,
+              1.44
+            ],
+            "rmse": 1.7,
+            "bias": -0.0,
+            "r2": 0.513
+          },
+          "watch": {
+            "mae": 1.07,
+            "mae_ci": [
+              1.01,
+              1.13
+            ],
+            "rmse": 1.36,
+            "bias": -0.01,
+            "r2": 0.691,
+            "coverage_90": 0.902,
+            "half_width": 2.31
+          }
+        }
+      }
+    },
+    "vo2max": {
+      "0.70": {
+        "tests": 572,
+        "athletes": 505,
+        "median_pct_of_test_time": 46.2,
+        "median_pct_of_vo2max_reached": 59.1,
+        "models": {
+          "demographics": {
+            "mae": 5.23,
+            "mae_ci": [
+              4.89,
+              5.58
+            ],
+            "rmse": 6.68,
+            "bias": 0.02,
+            "r2": 0.237,
+            "coverage_90": 0.903,
+            "half_width": 11.28
+          },
+          "full": {
+            "mae": 4.19,
+            "mae_ci": [
+              3.91,
+              4.47
+            ],
+            "rmse": 5.32,
+            "bias": 0.02,
+            "r2": 0.516,
+            "coverage_90": 0.904,
+            "half_width": 8.94
+          },
+          "kinetic": {
+            "mae": 4.8,
+            "mae_ci": [
+              4.48,
+              5.12
+            ],
+            "rmse": 6.11,
+            "bias": -0.01,
+            "r2": 0.362
+          },
+          "textbook": {
+            "mae": 5.42,
+            "mae_ci": [
+              5.06,
+              5.78
+            ],
+            "rmse": 6.88,
+            "bias": -0.01,
+            "r2": 0.189
+          },
+          "textbook_raw": {
+            "mae": 7.42,
+            "mae_ci": [
+              6.94,
+              7.93
+            ],
+            "rmse": 9.68,
+            "bias": -1.04,
+            "r2": -0.603
+          },
+          "watch": {
+            "mae": 5.09,
+            "mae_ci": [
+              4.76,
+              5.42
+            ],
+            "rmse": 6.43,
+            "bias": -0.01,
+            "r2": 0.294,
+            "coverage_90": 0.906,
+            "half_width": 10.82
+          }
+        }
+      },
+      "0.75": {
+        "tests": 704,
+        "athletes": 613,
+        "median_pct_of_test_time": 52.0,
+        "median_pct_of_vo2max_reached": 65.6,
+        "models": {
+          "demographics": {
+            "mae": 5.33,
+            "mae_ci": [
+              5.01,
+              5.66
+            ],
+            "rmse": 6.79,
+            "bias": 0.03,
+            "r2": 0.275,
+            "coverage_90": 0.902,
+            "half_width": 11.42
+          },
+          "full": {
+            "mae": 4.01,
+            "mae_ci": [
+              3.77,
+              4.25
+            ],
+            "rmse": 5.1,
+            "bias": 0.03,
+            "r2": 0.591,
+            "coverage_90": 0.905,
+            "half_width": 8.74
+          },
+          "kinetic": {
+            "mae": 4.73,
+            "mae_ci": [
+              4.44,
+              5.03
+            ],
+            "rmse": 6.02,
+            "bias": -0.01,
+            "r2": 0.429
+          },
+          "textbook": {
+            "mae": 5.2,
+            "mae_ci": [
+              4.89,
+              5.52
+            ],
+            "rmse": 6.64,
+            "bias": -0.01,
+            "r2": 0.306
+          },
+          "textbook_raw": {
+            "mae": 6.38,
+            "mae_ci": [
+              5.97,
+              6.8
+            ],
+            "rmse": 8.29,
+            "bias": -0.35,
+            "r2": -0.083
+          },
+          "watch": {
+            "mae": 5.14,
+            "mae_ci": [
+              4.84,
+              5.44
+            ],
+            "rmse": 6.49,
+            "bias": -0.01,
+            "r2": 0.336,
+            "coverage_90": 0.897,
+            "half_width": 10.9
+          }
+        }
+      },
+      "0.80": {
+        "tests": 793,
+        "athletes": 691,
+        "median_pct_of_test_time": 58.5,
+        "median_pct_of_vo2max_reached": 71.3,
+        "models": {
+          "demographics": {
+            "mae": 5.46,
+            "mae_ci": [
+              5.15,
+              5.8
+            ],
+            "rmse": 6.96,
+            "bias": 0.0,
+            "r2": 0.311,
+            "coverage_90": 0.9,
+            "half_width": 11.64
+          },
+          "full": {
+            "mae": 3.65,
+            "mae_ci": [
+              3.44,
+              3.88
+            ],
+            "rmse": 4.75,
+            "bias": -0.03,
+            "r2": 0.678,
+            "coverage_90": 0.902,
+            "half_width": 7.88
+          },
+          "kinetic": {
+            "mae": 4.5,
+            "mae_ci": [
+              4.23,
+              4.77
+            ],
+            "rmse": 5.82,
+            "bias": -0.02,
+            "r2": 0.518
+          },
+          "textbook": {
+            "mae": 4.9,
+            "mae_ci": [
+              4.61,
+              5.2
+            ],
+            "rmse": 6.35,
+            "bias": -0.0,
+            "r2": 0.426
+          },
+          "textbook_raw": {
+            "mae": 5.51,
+            "mae_ci": [
+              5.19,
+              5.88
+            ],
+            "rmse": 7.26,
+            "bias": -0.4,
+            "r2": 0.249
+          },
+          "watch": {
+            "mae": 5.11,
+            "mae_ci": [
+              4.82,
+              5.41
+            ],
+            "rmse": 6.51,
+            "bias": -0.01,
+            "r2": 0.397,
+            "coverage_90": 0.897,
+            "half_width": 10.97
+          }
+        }
+      },
+      "0.85": {
+        "tests": 830,
+        "athletes": 725,
+        "median_pct_of_test_time": 65.9,
+        "median_pct_of_vo2max_reached": 77.7,
+        "models": {
+          "demographics": {
+            "mae": 5.48,
+            "mae_ci": [
+              5.19,
+              5.81
+            ],
+            "rmse": 6.99,
+            "bias": -0.01,
+            "r2": 0.328,
+            "coverage_90": 0.901,
+            "half_width": 11.78
+          },
+          "full": {
+            "mae": 3.21,
+            "mae_ci": [
+              3.03,
+              3.4
+            ],
+            "rmse": 4.15,
+            "bias": -0.09,
+            "r2": 0.763,
+            "coverage_90": 0.899,
+            "half_width": 6.79
+          },
+          "kinetic": {
+            "mae": 4.18,
+            "mae_ci": [
+              3.93,
+              4.44
+            ],
+            "rmse": 5.51,
+            "bias": -0.02,
+            "r2": 0.583
+          },
+          "textbook": {
+            "mae": 4.48,
+            "mae_ci": [
+              4.21,
+              4.76
+            ],
+            "rmse": 5.91,
+            "bias": -0.0,
+            "r2": 0.519
+          },
+          "textbook_raw": {
+            "mae": 4.74,
+            "mae_ci": [
+              4.44,
+              5.08
+            ],
+            "rmse": 6.41,
+            "bias": -0.48,
+            "r2": 0.435
+          },
+          "watch": {
+            "mae": 5.11,
+            "mae_ci": [
+              4.83,
+              5.42
+            ],
+            "rmse": 6.59,
+            "bias": -0.05,
+            "r2": 0.402,
+            "coverage_90": 0.896,
+            "half_width": 10.87
+          }
+        }
+      },
+      "0.90": {
+        "tests": 824,
+        "athletes": 722,
+        "median_pct_of_test_time": 74.8,
+        "median_pct_of_vo2max_reached": 84.7,
+        "models": {
+          "demographics": {
+            "mae": 5.52,
+            "mae_ci": [
+              5.19,
+              5.82
+            ],
+            "rmse": 7.06,
+            "bias": 0.01,
+            "r2": 0.338,
+            "coverage_90": 0.897,
+            "half_width": 11.84
+          },
+          "full": {
+            "mae": 2.68,
+            "mae_ci": [
+              2.53,
+              2.85
+            ],
+            "rmse": 3.52,
+            "bias": -0.12,
+            "r2": 0.836,
+            "coverage_90": 0.902,
+            "half_width": 5.52
+          },
+          "kinetic": {
+            "mae": 3.81,
+            "mae_ci": [
+              3.59,
+              4.04
+            ],
+            "rmse": 4.99,
+            "bias": -0.0,
+            "r2": 0.67
+          },
+          "textbook": {
+            "mae": 3.9,
+            "mae_ci": [
+              3.65,
+              4.15
+            ],
+            "rmse": 5.21,
+            "bias": 0.0,
+            "r2": 0.639
+          },
+          "textbook_raw": {
+            "mae": 4.02,
+            "mae_ci": [
+              3.76,
+              4.29
+            ],
+            "rmse": 5.44,
+            "bias": -0.54,
+            "r2": 0.608
+          },
+          "watch": {
+            "mae": 5.06,
+            "mae_ci": [
+              4.76,
+              5.36
+            ],
+            "rmse": 6.57,
+            "bias": -0.05,
+            "r2": 0.427,
+            "coverage_90": 0.898,
+            "half_width": 10.87
+          }
+        }
+      }
+    }
+  },
+  "same_tests": {
+    "peak_speed": {
+      "0.70": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 46.0,
+        "median_pct_of_vo2max_reached": 58.9,
+        "models": {
+          "demographics": {
+            "mae": 1.34,
+            "mae_ci": [
+              1.24,
+              1.44
+            ],
+            "rmse": 1.75,
+            "bias": 0.02,
+            "r2": 0.167,
+            "coverage_90": 0.916,
+            "half_width": 2.8
+          },
+          "full": {
+            "mae": 1.11,
+            "mae_ci": [
+              1.04,
+              1.2
+            ],
+            "rmse": 1.44,
+            "bias": -0.03,
+            "r2": 0.436,
+            "coverage_90": 0.913,
+            "half_width": 2.45
+          },
+          "kinetic": {
+            "mae": 1.36,
+            "mae_ci": [
+              1.26,
+              1.46
+            ],
+            "rmse": 1.72,
+            "bias": -0.07,
+            "r2": 0.192
+          },
+          "watch": {
+            "mae": 1.15,
+            "mae_ci": [
+              1.08,
+              1.24
+            ],
+            "rmse": 1.5,
+            "bias": -0.04,
+            "r2": 0.386,
+            "coverage_90": 0.919,
+            "half_width": 2.5
+          }
+        }
+      },
+      "0.75": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 53.0,
+        "median_pct_of_vo2max_reached": 66.7,
+        "models": {
+          "demographics": {
+            "mae": 1.35,
+            "mae_ci": [
+              1.25,
+              1.45
+            ],
+            "rmse": 1.75,
+            "bias": -0.21,
+            "r2": 0.163,
+            "coverage_90": 0.925,
+            "half_width": 2.97
+          },
+          "full": {
+            "mae": 1.05,
+            "mae_ci": [
+              0.98,
+              1.12
+            ],
+            "rmse": 1.34,
+            "bias": -0.07,
+            "r2": 0.51,
+            "coverage_90": 0.934,
+            "half_width": 2.57
+          },
+          "kinetic": {
+            "mae": 1.31,
+            "mae_ci": [
+              1.22,
+              1.41
+            ],
+            "rmse": 1.66,
+            "bias": -0.13,
+            "r2": 0.247
+          },
+          "watch": {
+            "mae": 1.1,
+            "mae_ci": [
+              1.03,
+              1.18
+            ],
+            "rmse": 1.42,
+            "bias": -0.08,
+            "r2": 0.454,
+            "coverage_90": 0.93,
+            "half_width": 2.66
+          }
+        }
+      },
+      "0.80": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 60.0,
+        "median_pct_of_vo2max_reached": 72.3,
+        "models": {
+          "demographics": {
+            "mae": 1.37,
+            "mae_ci": [
+              1.27,
+              1.47
+            ],
+            "rmse": 1.76,
+            "bias": -0.33,
+            "r2": 0.156,
+            "coverage_90": 0.941,
+            "half_width": 3.2
+          },
+          "full": {
+            "mae": 0.99,
+            "mae_ci": [
+              0.92,
+              1.06
+            ],
+            "rmse": 1.27,
+            "bias": -0.07,
+            "r2": 0.564,
+            "coverage_90": 0.937,
+            "half_width": 2.39
+          },
+          "kinetic": {
+            "mae": 1.26,
+            "mae_ci": [
+              1.17,
+              1.35
+            ],
+            "rmse": 1.62,
+            "bias": -0.16,
+            "r2": 0.283
+          },
+          "watch": {
+            "mae": 1.07,
+            "mae_ci": [
+              1.0,
+              1.15
+            ],
+            "rmse": 1.37,
+            "bias": -0.08,
+            "r2": 0.493,
+            "coverage_90": 0.938,
+            "half_width": 2.62
+          }
+        }
+      },
+      "0.85": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 68.0,
+        "median_pct_of_vo2max_reached": 78.9,
+        "models": {
+          "demographics": {
+            "mae": 1.39,
+            "mae_ci": [
+              1.29,
+              1.49
+            ],
+            "rmse": 1.78,
+            "bias": -0.41,
+            "r2": 0.137,
+            "coverage_90": 0.945,
+            "half_width": 3.29
+          },
+          "full": {
+            "mae": 0.91,
+            "mae_ci": [
+              0.85,
+              0.98
+            ],
+            "rmse": 1.17,
+            "bias": -0.06,
+            "r2": 0.63,
+            "coverage_90": 0.943,
+            "half_width": 2.19
+          },
+          "kinetic": {
+            "mae": 1.23,
+            "mae_ci": [
+              1.14,
+              1.31
+            ],
+            "rmse": 1.56,
+            "bias": -0.22,
+            "r2": 0.34
+          },
+          "watch": {
+            "mae": 1.04,
+            "mae_ci": [
+              0.97,
+              1.11
+            ],
+            "rmse": 1.32,
+            "bias": -0.08,
+            "r2": 0.53,
+            "coverage_90": 0.932,
+            "half_width": 2.47
+          }
+        }
+      },
+      "0.90": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 77.2,
+        "median_pct_of_vo2max_reached": 86.4,
+        "models": {
+          "demographics": {
+            "mae": 1.4,
+            "mae_ci": [
+              1.3,
+              1.5
+            ],
+            "rmse": 1.79,
+            "bias": -0.44,
+            "r2": 0.126,
+            "coverage_90": 0.944,
+            "half_width": 3.32
+          },
+          "full": {
+            "mae": 0.84,
+            "mae_ci": [
+              0.78,
+              0.9
+            ],
+            "rmse": 1.06,
+            "bias": -0.02,
+            "r2": 0.697,
+            "coverage_90": 0.936,
+            "half_width": 1.93
+          },
+          "kinetic": {
+            "mae": 1.22,
+            "mae_ci": [
+              1.14,
+              1.3
+            ],
+            "rmse": 1.53,
+            "bias": -0.16,
+            "r2": 0.364
+          },
+          "watch": {
+            "mae": 1.01,
+            "mae_ci": [
+              0.95,
+              1.08
+            ],
+            "rmse": 1.26,
+            "bias": -0.01,
+            "r2": 0.567,
+            "coverage_90": 0.923,
+            "half_width": 2.31
+          }
+        }
+      }
+    },
+    "vo2max": {
+      "0.70": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 46.0,
+        "median_pct_of_vo2max_reached": 58.9,
+        "models": {
+          "demographics": {
+            "mae": 5.18,
+            "mae_ci": [
+              4.83,
+              5.53
+            ],
+            "rmse": 6.59,
+            "bias": -0.01,
+            "r2": 0.235,
+            "coverage_90": 0.905,
+            "half_width": 11.28
+          },
+          "full": {
+            "mae": 4.17,
+            "mae_ci": [
+              3.9,
+              4.46
+            ],
+            "rmse": 5.28,
+            "bias": -0.09,
+            "r2": 0.508,
+            "coverage_90": 0.907,
+            "half_width": 8.94
+          },
+          "kinetic": {
+            "mae": 4.72,
+            "mae_ci": [
+              4.4,
+              5.04
+            ],
+            "rmse": 6.0,
+            "bias": -0.19,
+            "r2": 0.366
+          },
+          "textbook": {
+            "mae": 5.35,
+            "mae_ci": [
+              5.01,
+              5.71
+            ],
+            "rmse": 6.77,
+            "bias": -0.15,
+            "r2": 0.192
+          },
+          "textbook_raw": {
+            "mae": 7.31,
+            "mae_ci": [
+              6.8,
+              7.86
+            ],
+            "rmse": 9.57,
+            "bias": -1.31,
+            "r2": -0.612
+          },
+          "watch": {
+            "mae": 5.03,
+            "mae_ci": [
+              4.71,
+              5.36
+            ],
+            "rmse": 6.34,
+            "bias": -0.12,
+            "r2": 0.293,
+            "coverage_90": 0.91,
+            "half_width": 10.82
+          }
+        }
+      },
+      "0.75": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 53.0,
+        "median_pct_of_vo2max_reached": 66.7,
+        "models": {
+          "demographics": {
+            "mae": 5.18,
+            "mae_ci": [
+              4.82,
+              5.53
+            ],
+            "rmse": 6.6,
+            "bias": -0.51,
+            "r2": 0.232,
+            "coverage_90": 0.908,
+            "half_width": 11.42
+          },
+          "full": {
+            "mae": 3.86,
+            "mae_ci": [
+              3.6,
+              4.13
+            ],
+            "rmse": 4.94,
+            "bias": -0.12,
+            "r2": 0.57,
+            "coverage_90": 0.914,
+            "half_width": 8.74
+          },
+          "kinetic": {
+            "mae": 4.46,
+            "mae_ci": [
+              4.16,
+              4.77
+            ],
+            "rmse": 5.74,
+            "bias": -0.37,
+            "r2": 0.419
+          },
+          "textbook": {
+            "mae": 4.94,
+            "mae_ci": [
+              4.62,
+              5.27
+            ],
+            "rmse": 6.27,
+            "bias": -0.11,
+            "r2": 0.307
+          },
+          "textbook_raw": {
+            "mae": 5.92,
+            "mae_ci": [
+              5.54,
+              6.33
+            ],
+            "rmse": 7.58,
+            "bias": 0.45,
+            "r2": -0.011
+          },
+          "watch": {
+            "mae": 5.02,
+            "mae_ci": [
+              4.69,
+              5.37
+            ],
+            "rmse": 6.36,
+            "bias": -0.23,
+            "r2": 0.287,
+            "coverage_90": 0.9,
+            "half_width": 10.89
+          }
+        }
+      },
+      "0.80": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 60.0,
+        "median_pct_of_vo2max_reached": 72.3,
+        "models": {
+          "demographics": {
+            "mae": 5.19,
+            "mae_ci": [
+              4.83,
+              5.55
+            ],
+            "rmse": 6.63,
+            "bias": -0.76,
+            "r2": 0.226,
+            "coverage_90": 0.911,
+            "half_width": 11.64
+          },
+          "full": {
+            "mae": 3.54,
+            "mae_ci": [
+              3.28,
+              3.8
+            ],
+            "rmse": 4.64,
+            "bias": -0.16,
+            "r2": 0.62,
+            "coverage_90": 0.91,
+            "half_width": 7.87
+          },
+          "kinetic": {
+            "mae": 4.12,
+            "mae_ci": [
+              3.82,
+              4.41
+            ],
+            "rmse": 5.37,
+            "bias": -0.34,
+            "r2": 0.491
+          },
+          "textbook": {
+            "mae": 4.46,
+            "mae_ci": [
+              4.15,
+              4.76
+            ],
+            "rmse": 5.74,
+            "bias": 0.15,
+            "r2": 0.419
+          },
+          "textbook_raw": {
+            "mae": 4.93,
+            "mae_ci": [
+              4.6,
+              5.27
+            ],
+            "rmse": 6.36,
+            "bias": 0.79,
+            "r2": 0.287
+          },
+          "watch": {
+            "mae": 4.94,
+            "mae_ci": [
+              4.61,
+              5.27
+            ],
+            "rmse": 6.28,
+            "bias": -0.23,
+            "r2": 0.306,
+            "coverage_90": 0.904,
+            "half_width": 10.97
+          }
+        }
+      },
+      "0.85": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 68.0,
+        "median_pct_of_vo2max_reached": 78.9,
+        "models": {
+          "demographics": {
+            "mae": 5.19,
+            "mae_ci": [
+              4.83,
+              5.56
+            ],
+            "rmse": 6.64,
+            "bias": -0.84,
+            "r2": 0.223,
+            "coverage_90": 0.911,
+            "half_width": 11.78
+          },
+          "full": {
+            "mae": 3.01,
+            "mae_ci": [
+              2.8,
+              3.21
+            ],
+            "rmse": 3.89,
+            "bias": -0.16,
+            "r2": 0.733,
+            "coverage_90": 0.917,
+            "half_width": 6.79
+          },
+          "kinetic": {
+            "mae": 3.7,
+            "mae_ci": [
+              3.43,
+              3.97
+            ],
+            "rmse": 4.86,
+            "bias": -0.31,
+            "r2": 0.584
+          },
+          "textbook": {
+            "mae": 3.95,
+            "mae_ci": [
+              3.66,
+              4.23
+            ],
+            "rmse": 5.13,
+            "bias": 0.3,
+            "r2": 0.537
+          },
+          "textbook_raw": {
+            "mae": 4.11,
+            "mae_ci": [
+              3.82,
+              4.39
+            ],
+            "rmse": 5.34,
+            "bias": 0.59,
+            "r2": 0.497
+          },
+          "watch": {
+            "mae": 4.88,
+            "mae_ci": [
+              4.53,
+              5.21
+            ],
+            "rmse": 6.26,
+            "bias": -0.22,
+            "r2": 0.31,
+            "coverage_90": 0.907,
+            "half_width": 10.86
+          }
+        }
+      },
+      "0.90": {
+        "tests": 549,
+        "athletes": 484,
+        "median_pct_of_test_time": 77.2,
+        "median_pct_of_vo2max_reached": 86.4,
+        "models": {
+          "demographics": {
+            "mae": 5.19,
+            "mae_ci": [
+              4.83,
+              5.56
+            ],
+            "rmse": 6.65,
+            "bias": -0.84,
+            "r2": 0.221,
+            "coverage_90": 0.909,
+            "half_width": 11.83
+          },
+          "full": {
+            "mae": 2.38,
+            "mae_ci": [
+              2.21,
+              2.55
+            ],
+            "rmse": 3.1,
+            "bias": -0.14,
+            "r2": 0.831,
+            "coverage_90": 0.92,
+            "half_width": 5.52
+          },
+          "kinetic": {
+            "mae": 3.42,
+            "mae_ci": [
+              3.18,
+              3.67
+            ],
+            "rmse": 4.47,
+            "bias": -0.13,
+            "r2": 0.649
+          },
+          "textbook": {
+            "mae": 3.46,
+            "mae_ci": [
+              3.21,
+              3.69
+            ],
+            "rmse": 4.48,
+            "bias": 0.5,
+            "r2": 0.646
+          },
+          "textbook_raw": {
+            "mae": 3.54,
+            "mae_ci": [
+              3.29,
+              3.78
+            ],
+            "rmse": 4.57,
+            "bias": 0.49,
+            "r2": 0.632
+          },
+          "watch": {
+            "mae": 4.84,
+            "mae_ci": [
+              4.51,
+              5.17
+            ],
+            "rmse": 6.23,
+            "bias": -0.04,
+            "r2": 0.317,
+            "coverage_90": 0.904,
+            "half_width": 10.87
+          }
+        }
+      }
+    }
+  },
+  "gains_at_0.85": {
+    "vo2max: full vs textbook": {
+      "gain": 1.26,
+      "ci": [
+        1.06,
+        1.48
+      ]
+    },
+    "vo2max: kinetic vs textbook": {
+      "gain": 0.3,
+      "ci": [
+        0.11,
+        0.48
+      ]
+    },
+    "vo2max: watch vs demographics": {
+      "gain": 0.36,
+      "ci": [
+        0.22,
+        0.52
+      ]
+    },
+    "peak_speed: watch vs demographics": {
+      "gain": 0.4,
+      "ci": [
+        0.31,
+        0.5
+      ]
+    },
+    "peak_speed: full vs watch": {
+      "gain": 0.12,
+      "ci": [
+        0.09,
+        0.16
+      ]
+    }
+  }
+}
